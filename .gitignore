@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller / Inno Setup build output
+build/
+dist/
+*.spec.bak
+
+# BMO runtime / local
+*.bmo
+screenshot_*.png
+/app/utils/_updates_local.py
+/installer/
+/validation/
+/assets_originals/
+/BMO_*AUDIT*.md
+/BMO_REVIEW.md
+/.pytest_cache/
+/.coverage
+/test-results.xml
+/packaged-runtime.json
+*.log
+*.pdf
+*.zip
+*.exe
+*.pfx
+*.p12
+*.pem
+*.key
+.env
+.env.*
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/

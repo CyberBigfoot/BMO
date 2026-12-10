@@ -1,0 +1,502 @@
+{
+  "format": "BMO dependency inventory 1",
+  "dependencies": [
+    {
+      "name": "asn1crypto",
+      "version": "1.5.1",
+      "license": "MIT",
+      "project_urls": [],
+      "notices": [
+        "licenses/asn1crypto/LICENSE"
+      ],
+      "source_distribution": "https://pypi.org/project/asn1crypto/1.5.1/#files"
+    },
+    {
+      "name": "certifi",
+      "version": "2026.10.19",
+      "license": "MPL-2.0",
+      "project_urls": [
+        "Source, https://github.com/certifi/python-certifi"
+      ],
+      "notices": [
+        "licenses/certifi/licenses/LICENSE"
+      ],
+      "source_distribution": "https://pypi.org/project/certifi/2026.10.19/#files"
+    },
+    {
+      "name": "cffi",
+      "version": "2.1.1",
+      "license": "MIT-0",
+      "project_urls": [
+        "Documentation, https://cffi.readthedocs.io/",
+        "Changelog, https://cffi.readthedocs.io/en/latest/whatsnew.html",
+        "Download, https://github.com/python-cffi/cffi/releases",
+        "Contact, https://groups.google.com/forum/#!forum/python-cffi",
+        "Source Code, https://github.com/python-cffi/cffi",
+        "Issue Tracker, https://github.com/python-cffi/cffi/issues"
+      ],
+      "notices": [
+        "licenses/cffi/licenses/LICENSE"
+      ],
+      "source_distribution": "https://pypi.org/project/cffi/2.1.1/#files"
+    },
+    {
+      "name": "charset-normalizer",
+      "version": "3.5.2",
+      "license": "MIT",
+      "project_urls": [
+        "Changelog, https://github.com/jawah/charset_normalizer/blob/master/CHANGELOG.md",
+        "Documentation, https://charset-normalizer.readthedocs.io/",
+        "Code, https://github.com/jawah/charset_normalizer",
+        "Issue tracker, https://github.com/jawah/charset_normalizer/issues"
+      ],
+      "notices": [
+        "licenses/charset-normalizer/licenses/LICENSE"
+      ],
+      "source_distribution": "https://pypi.org/project/charset-normalizer/3.5.2/#files"
+    },
+    {
+      "name": "cloudpickle",
+      "version": "3.1.2",
+      "license": "BSD-3-Clause",
+      "project_urls": [],
+      "notices": [
+        "licenses/cloudpickle/licenses/LICENSE"
+      ],
+      "source_distribution": "https://pypi.org/project/cloudpickle/3.1.2/#files"
+    },
+    {
+      "name": "cryptography",
+      "version": "49.0.0",
+      "license": "Apache-2.0 OR BSD-3-Clause",
+      "project_urls": [
+        "changelog, https://cryptography.io/en/latest/changelog/",
+        "documentation, https://cryptography.io/",
+        "homepage, https://github.com/pyca/cryptography",
+        "issues, https://github.com/pyca/cryptography/issues",
+        "source, https://github.com/pyca/cryptography/"
+      ],
+      "notices": [
+        "licenses/cryptography/licenses/LICENSE",
+        "licenses/cryptography/licenses/LICENSE.APACHE",
+        "licenses/cryptography/licenses/LICENSE.BSD"
+      ],
+      "source_distribution": "https://pypi.org/project/cryptography/49.0.0/#files"
+    },
+    {
+      "name": "et_xmlfile",
+      "version": "2.0.0",
+      "license": "MIT",
+      "project_urls": [
+        "Documentation, https://openpyxl.pages.heptapod.net/et_xmlfile/",
+        "Source, https://foss.heptapod.net/openpyxl/et_xmlfile",
+        "Tracker, https://foss.heptapod.net/openpyxl/et_xmfile/-/issues"
+      ],
+      "notices": [
+        "licenses/et-xmlfile/LICENCE.python",
+        "licenses/et-xmlfile/LICENCE.rst"
+      ],
+      "source_distribution": "https://pypi.org/project/et-xmlfile/2.0.0/#files"
+    },
+    {
+      "name": "fire",
+      "version": "0.7.1",
+      "license": "Apache-2.0",
+      "project_urls": [
+        "Homepage, https://github.com/google/python-fire",
+        "Repository, https://github.com/google/python-fire"
+      ],
+      "notices": [
+        "licenses/fire/licenses/LICENSE"
+      ],
+      "source_distribution": "https://pypi.org/project/fire/0.7.1/#files"
+    },
+    {
+      "name": "fonttools",
+      "version": "4.63.0",
+      "license": "MIT",
+      "project_urls": [],
+      "notices": [
+        "licenses/fonttools/licenses/LICENSE",
+        "licenses/fonttools/licenses/LICENSE.external"
+      ],
+      "source_distribution": "https://pypi.org/project/fonttools/4.63.0/#files"
+    },
+    {
+      "name": "idna",
+      "version": "3.20",
+      "license": "BSD-3-Clause",
+      "project_urls": [
+        "Changelog, https://github.com/kjd/idna/blob/master/HISTORY.md",
+        "Issue tracker, https://github.com/kjd/idna/issues",
+        "Source, https://github.com/kjd/idna"
+      ],
+      "notices": [
+        "licenses/idna/licenses/LICENSE.md"
+      ],
+      "source_distribution": "https://pypi.org/project/idna/3.20/#files"
+    },
+    {
+      "name": "lxml",
+      "version": "6.1.3",
+      "license": "BSD-3-Clause",
+      "project_urls": [
+        "Source, https://github.com/lxml/lxml",
+        "Bug Tracker, https://bugs.launchpad.net/lxml"
+      ],
+      "notices": [
+        "licenses/lxml/licenses/LICENSE.txt",
+        "licenses/lxml/licenses/LICENSES.txt"
+      ],
+      "source_distribution": "https://pypi.org/project/lxml/6.1.3/#files"
+    },
+    {
+      "name": "numpy",
+      "version": "2.5.0",
+      "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "project_urls": [
+        "homepage, https://numpy.org",
+        "documentation, https://numpy.org/doc/",
+        "source, https://github.com/numpy/numpy",
+        "download, https://pypi.org/project/numpy/#files",
+        "tracker, https://github.com/numpy/numpy/issues",
+        "release notes, https://numpy.org/doc/stable/release"
+      ],
+      "notices": [
+        "licenses/numpy/licenses/LICENSE.txt",
+        "licenses/numpy/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+        "licenses/numpy/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+        "licenses/numpy/licenses/numpy/_core/src/highway/LICENSE",
+        "licenses/numpy/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+        "licenses/numpy/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+        "licenses/numpy/licenses/numpy/_core/src/umath/svml/LICENSE",
+        "licenses/numpy/licenses/numpy/fft/pocketfft/LICENSE.md",
+        "licenses/numpy/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+        "licenses/numpy/licenses/numpy/ma/LICENSE",
+        "licenses/numpy/licenses/numpy/random/LICENSE.md",
+        "licenses/numpy/licenses/numpy/random/src/distributions/LICENSE.md",
+        "licenses/numpy/licenses/numpy/random/src/mt19937/LICENSE.md",
+        "licenses/numpy/licenses/numpy/random/src/pcg64/LICENSE.md",
+        "licenses/numpy/licenses/numpy/random/src/philox/LICENSE.md",
+        "licenses/numpy/licenses/numpy/random/src/sfc64/LICENSE.md",
+        "licenses/numpy/licenses/numpy/random/src/splitmix64/LICENSE.md"
+      ],
+      "source_distribution": "https://pypi.org/project/numpy/2.5.0/#files"
+    },
+    {
+      "name": "opencv-python-headless",
+      "version": "5.0.0.93",
+      "license": "Apache 2.0",
+      "project_urls": [],
+      "notices": [
+        "licenses/opencv-python-headless/LICENSE-3RD-PARTY.txt",
+        "licenses/opencv-python-headless/LICENSE.txt"
+      ],
+      "source_distribution": "https://pypi.org/project/opencv-python-headless/5.0.0.93/#files"
+    },
+    {
+      "name": "openpyxl",
+      "version": "3.1.5",
+      "license": "MIT",
+      "project_urls": [
+        "Documentation, https://openpyxl.readthedocs.io/en/stable/",
+        "Source, https://foss.heptapod.net/openpyxl/openpyxl",
+        "Tracker, https://foss.heptapod.net/openpyxl/openpyxl/-/issues"
+      ],
+      "notices": [
+        "licenses/openpyxl/LICENCE.rst"
+      ],
+      "source_distribution": "https://pypi.org/project/openpyxl/3.1.5/#files"
+    },
+    {
+      "name": "oscrypto",
+      "version": "1.3.0",
+      "license": "MIT",
+      "project_urls": [],
+      "notices": [
+        "licenses/oscrypto/LICENSE"
+      ],
+      "source_distribution": "https://pypi.org/project/oscrypto/1.3.0/#files"
+    },
+    {
+      "name": "pdf2docx",
+      "version": "0.5.13",
+      "license": "MIT",
+      "project_urls": [],
+      "notices": [
+        "licenses/pdf2docx/licenses/LICENSE"
+      ],
+      "source_distribution": "https://pypi.org/project/pdf2docx/0.5.13/#files"
+    },
+    {
+      "name": "pillow",
+      "version": "12.2.0",
+      "license": "MIT-CMU",
+      "project_urls": [
+        "Release notes, https://pillow.readthedocs.io/en/stable/releasenotes/index.html",
+        "Changelog, https://github.com/python-pillow/Pillow/releases",
+        "Documentation, https://pillow.readthedocs.io",
+        "Funding, https://tidelift.com/subscription/pkg/pypi-pillow?utm_source=pypi-pillow&utm_medium=pypi",
+        "Homepage, https://python-pillow.github.io",
+        "Mastodon, https://fosstodon.org/@pillow",
+        "Source, https://github.com/python-pillow/Pillow"
+      ],
+      "notices": [
+        "licenses/pillow/licenses/LICENSE"
+      ],
+      "source_distribution": "https://pypi.org/project/pillow/12.2.0/#files"
+    },
+    {
+      "name": "pycparser",
+      "version": "3.11",
+      "license": "BSD-3-Clause",
+      "project_urls": [
+        "Homepage, https://github.com/eliben/pycparser"
+      ],
+      "notices": [
+        "licenses/pycparser/licenses/LICENSE"
+      ],
+      "source_distribution": "https://pypi.org/project/pycparser/3.11/#files"
+    },
+    {
+      "name": "pyHanko",
+      "version": "0.35.1",
+      "license": "MIT",
+      "project_urls": [
+        "Homepage, https://github.com/MatthiasValvekens/pyHanko",
+        "Documentation, https://docs.pyhanko.eu/",
+        "Changes, https://docs.pyhanko.eu/en/latest/changelog.html",
+        "Source Code, https://github.com/MatthiasValvekens/pyHanko",
+        "Issue Tracker, https://github.com/MatthiasValvekens/pyHanko/issues"
+      ],
+      "notices": [
+        "licenses/pyhanko/licenses/LICENSE",
+        "licenses/pyhanko/licenses/src/pyhanko/pdf_utils/LICENSE.PyPDF2"
+      ],
+      "source_distribution": "https://pypi.org/project/pyhanko/0.35.1/#files"
+    },
+    {
+      "name": "pyhanko-certvalidator",
+      "version": "0.31.4",
+      "license": "MIT",
+      "project_urls": [
+        "Homepage, https://github.com/MatthiasValvekens/pyHanko/tree/master/pkgs/pyhanko-certvalidator"
+      ],
+      "notices": [
+        "licenses/pyhanko-certvalidator/licenses/LICENSE"
+      ],
+      "source_distribution": "https://pypi.org/project/pyhanko-certvalidator/0.31.4/#files"
+    },
+    {
+      "name": "PyMuPDF",
+      "version": "1.27.2.3",
+      "license": "Dual Licensed - GNU AFFERO GPL 3.0 or Artifex Commercial License",
+      "project_urls": [
+        "Documentation, https://pymupdf.readthedocs.io/",
+        "Source, https://github.com/pymupdf/pymupdf",
+        "Tracker, https://github.com/pymupdf/PyMuPDF/issues",
+        "Changelog, https://pymupdf.readthedocs.io/en/latest/changes.html"
+      ],
+      "notices": [
+        "licenses/pymupdf/COPYING"
+      ],
+      "source_distribution": "https://pypi.org/project/pymupdf/1.27.2.3/#files"
+    },
+    {
+      "name": "pypdf",
+      "version": "6.13.2",
+      "license": "BSD-3-Clause",
+      "project_urls": [
+        "Bug Reports, https://github.com/py-pdf/pypdf/issues",
+        "Changelog, https://pypdf.readthedocs.io/en/latest/meta/CHANGELOG.html",
+        "Documentation, https://pypdf.readthedocs.io/en/latest/",
+        "Source, https://github.com/py-pdf/pypdf"
+      ],
+      "notices": [
+        "licenses/pypdf/licenses/LICENSE"
+      ],
+      "source_distribution": "https://pypi.org/project/pypdf/6.13.2/#files"
+    },
+    {
+      "name": "PyQt6",
+      "version": "6.11.0",
+      "license": "GPL-3.0-only",
+      "project_urls": [
+        "homepage, https://www.riverbankcomputing.com/software/pyqt/"
+      ],
+      "notices": [
+        "licenses/pyqt6/licenses/LICENSE"
+      ],
+      "source_distribution": "https://pypi.org/project/pyqt6/6.11.0/#files"
+    },
+    {
+      "name": "PyQt6-Qt6",
+      "version": "6.11.1",
+      "license": "LGPL v3",
+      "project_urls": [],
+      "notices": [
+        "licenses/pyqt6-qt6/LICENSE"
+      ],
+      "source_distribution": "https://pypi.org/project/pyqt6-qt6/6.11.1/#files"
+    },
+    {
+      "name": "PyQt6_sip",
+      "version": "13.13.0",
+      "license": "BSD-2-Clause",
+      "project_urls": [],
+      "notices": [
+        "licenses/pyqt6-sip/licenses/LICENSE"
+      ],
+      "source_distribution": "https://pypi.org/project/pyqt6-sip/13.13.0/#files"
+    },
+    {
+      "name": "python-docx",
+      "version": "1.2.0",
+      "license": "MIT",
+      "project_urls": [
+        "Changelog, https://github.com/python-openxml/python-docx/blob/master/HISTORY.rst",
+        "Documentation, https://python-docx.readthedocs.org/en/latest/",
+        "Homepage, https://github.com/python-openxml/python-docx",
+        "Repository, https://github.com/python-openxml/python-docx"
+      ],
+      "notices": [
+        "licenses/python-docx/licenses/LICENSE"
+      ],
+      "source_distribution": "https://pypi.org/project/python-docx/1.2.0/#files"
+    },
+    {
+      "name": "PyYAML",
+      "version": "6.0.3",
+      "license": "MIT",
+      "project_urls": [
+        "Bug Tracker, https://github.com/yaml/pyyaml/issues",
+        "CI, https://github.com/yaml/pyyaml/actions",
+        "Documentation, https://pyyaml.org/wiki/PyYAMLDocumentation",
+        "Mailing lists, http://lists.sourceforge.net/lists/listinfo/yaml-core",
+        "Source Code, https://github.com/yaml/pyyaml"
+      ],
+      "notices": [
+        "licenses/pyyaml/licenses/LICENSE"
+      ],
+      "source_distribution": "https://pypi.org/project/pyyaml/6.0.3/#files"
+    },
+    {
+      "name": "reportlab",
+      "version": "4.5.1",
+      "license": "BSD license (see license.txt for details), Copyright (c) 2000-2025, ReportLab Inc.",
+      "project_urls": [],
+      "notices": [
+        "licenses/reportlab/licenses/LICENSE"
+      ],
+      "source_distribution": "https://pypi.org/project/reportlab/4.5.1/#files"
+    },
+    {
+      "name": "requests",
+      "version": "2.34.2",
+      "license": "Apache-2.0",
+      "project_urls": [
+        "Documentation, https://requests.readthedocs.io",
+        "Source, https://github.com/psf/requests"
+      ],
+      "notices": [
+        "licenses/requests/licenses/LICENSE",
+        "licenses/requests/licenses/NOTICE"
+      ],
+      "source_distribution": "https://pypi.org/project/requests/2.34.2/#files"
+    },
+    {
+      "name": "termcolor",
+      "version": "3.3.0",
+      "license": "MIT",
+      "project_urls": [
+        "Changelog, https://github.com/termcolor/termcolor/releases",
+        "Homepage, https://github.com/termcolor/termcolor",
+        "Source, https://github.com/termcolor/termcolor"
+      ],
+      "notices": [
+        "licenses/termcolor/licenses/COPYING.txt"
+      ],
+      "source_distribution": "https://pypi.org/project/termcolor/3.3.0/#files"
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "license": "PSF-2.0",
+      "project_urls": [
+        "Bug Tracker, https://github.com/python/typing_extensions/issues",
+        "Changes, https://github.com/python/typing_extensions/blob/main/CHANGELOG.md",
+        "Documentation, https://typing-extensions.readthedocs.io/",
+        "Home, https://github.com/python/typing_extensions",
+        "Q & A, https://github.com/python/typing/discussions",
+        "Repository, https://github.com/python/typing_extensions"
+      ],
+      "notices": [
+        "licenses/typing-extensions/licenses/LICENSE"
+      ],
+      "source_distribution": "https://pypi.org/project/typing-extensions/4.16.0/#files"
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.5",
+      "license": "Apache-2.0",
+      "project_urls": [
+        "Bug Reports, https://github.com/python/tzdata/issues",
+        "Source, https://github.com/python/tzdata",
+        "Documentation, https://tzdata.python.org"
+      ],
+      "notices": [
+        "licenses/tzdata/licenses/LICENSE",
+        "licenses/tzdata/licenses/licenses/LICENSE_APACHE"
+      ],
+      "source_distribution": "https://pypi.org/project/tzdata/2026.5/#files"
+    },
+    {
+      "name": "tzlocal",
+      "version": "5.4.4",
+      "license": "MIT",
+      "project_urls": [
+        "Source code, https://github.com/regebro/tzlocal",
+        "Changelog, https://github.com/regebro/tzlocal/blob/master/CHANGES.txt",
+        "Issue tracker, https://github.com/regebro/tzlocal/issues"
+      ],
+      "notices": [
+        "licenses/tzlocal/licenses/LICENSE.txt"
+      ],
+      "source_distribution": "https://pypi.org/project/tzlocal/5.4.4/#files"
+    },
+    {
+      "name": "uritools",
+      "version": "6.1.3",
+      "license": "MIT",
+      "project_urls": [
+        "Homepage, https://github.com/tkem/uritools/",
+        "Documentation, https://uritools.readthedocs.io/en/stable/",
+        "Source, https://github.com/tkem/uritools/",
+        "Repository, https://github.com/tkem/uritools/",
+        "Issues, https://github.com/tkem/uritools/issues",
+        "Changelog, https://github.com/tkem/uritools/blob/master/CHANGELOG.rst"
+      ],
+      "notices": [
+        "licenses/uritools/licenses/LICENSE"
+      ],
+      "source_distribution": "https://pypi.org/project/uritools/6.1.3/#files"
+    },
+    {
+      "name": "urllib3",
+      "version": "2.8.0",
+      "license": "MIT",
+      "project_urls": [
+        "Changelog, https://github.com/urllib3/urllib3/blob/main/CHANGES.rst",
+        "Documentation, https://urllib3.readthedocs.io",
+        "Code, https://github.com/urllib3/urllib3",
+        "Issue tracker, https://github.com/urllib3/urllib3/issues",
+        "Security policy, https://urllib3.readthedocs.io/en/latest/security.html"
+      ],
+      "notices": [
+        "licenses/urllib3/licenses/LICENSE.txt"
+      ],
+      "source_distribution": "https://pypi.org/project/urllib3/2.8.0/#files"
+    }
+  ],
+  "release_requirement": "Supply complete corresponding source for distributed copyleft dependencies, including native libraries and build inputs. PyPI links alone do not verify fulfillment."
+}

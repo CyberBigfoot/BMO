@@ -1,0 +1,3 @@
+# BMO — development / test dependencies (runtime deps come along via -r).
+-r requirements.txt
+pytest>=8.0

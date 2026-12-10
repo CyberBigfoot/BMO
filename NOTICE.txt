@@ -1,0 +1,29 @@
+BMO PDF Suite
+Copyright 2026 OnlyCyber
+
+This development version of BMO PDF Suite is distributed as open source
+under the GNU Affero General Public License, version 3 (AGPL-3.0-only).
+See LICENSE.txt. Earlier Apache-licensed BMO material retains its original
+notice, preserved in licenses/BMO-legacy-Apache-2.0.txt.
+
+Dependencies retain their own licenses. In particular, the open-source
+PyMuPDF build uses AGPL terms and PyQt6 uses GPLv3 terms. The application
+license does not replace dependency notices or corresponding-source
+obligations. Release builds must include the generated third-party license
+inventory and provide the corresponding source for the distributed versions.
+
+-------------------------------------------------------------------------------
+Acknowledgements
+
+BMO's tool/feature set was independently reimplemented in Python and was
+inspired by the bentopdf project. No bentopdf source code is included in or
+distributed with BMO PDF Suite.
+
+BMO bundles Tesseract OCR language data (assets/tessdata/eng.traineddata) from
+the tesseract-ocr "tessdata_fast" project, which is distributed under the Apache
+License, Version 2.0:
+
+    https://github.com/tesseract-ocr/tessdata_fast
+
+The OCR engine itself (Tesseract and Leptonica) is provided by the PyMuPDF
+library and is not a separate installation.

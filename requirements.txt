@@ -1,0 +1,30 @@
+# BMO PDF Suite — runtime dependencies (Python 3.12+, 64-bit)
+# Versions pinned to wheels verified against CPython 3.13 on Windows 11.
+
+PyQt6==6.11.0
+PyQt6-Qt6==6.11.1
+PyMuPDF==1.27.2.3        # fitz — rendering, annotation, editing, encryption
+pypdf==6.13.2            # auxiliary merge/split/form helpers
+reportlab==4.5.1         # vector content generation (stamps, overlays)
+cryptography==49.0.0     # sidecar/audit encryption + integrity helpers
+Pillow==12.2.0           # image handling for stamps/watermarks/clipboard
+requests==2.34.2         # Open-from-URL
+pyhanko==0.35.1          # cryptographic (PKI) digital signatures + validation
+pdf2docx==0.5.13         # Export to Word (.docx), layout-preserving
+python-docx==1.2.0       # Read .docx for Word->PDF import (also a pdf2docx dep,
+                         #   pinned explicitly because BMO imports it directly)
+openpyxl==3.1.5          # Export detected tables to Excel (.xlsx)
+
+# --- Build-time only (not required to run from source) ---
+# pyinstaller==6.11.1    # uncomment to build the one-folder dist
+
+# --- OCR for scanned documents (no extra dependency) ---
+# The OCR engine (Tesseract + Leptonica) is compiled into PyMuPDF, and BMO ships
+# the English language data in assets/tessdata/. Tools → OCR works out of the box.
+# Add more languages by dropping their *.traineddata into assets/tessdata/.
+
+cloudpickle==3.1.2       # serialize trusted app jobs for isolated worker processes
+
+numpy==2.5.0             # scan deskew projection analysis
+
+fonttools==4.63.0        # embedded-font PostScript/family name matching
